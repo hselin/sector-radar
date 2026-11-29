@@ -1,8 +1,8 @@
 {
   "sector": "Materials",
   "profile": {
-    "description": "The Materials sector encompasses companies involved in the discovery, development, and processing of raw materials, including chemicals, construction materials, metals, mining, and packaging products.",
-    "marketSizeUSD": "2.5T",
+    "description": "The Materials sector encompasses companies involved in the discovery, extraction, and processing of raw materials, including chemicals, metals, mining, construction materials, and packaging products.",
+    "marketSizeUSD": "6.5T",
     "constituentCount": 28,
     "topHoldings": [
       {
@@ -14,28 +14,16 @@
         "symbol": "SHW"
       },
       {
-        "name": "Freeport-McMoRan Inc.",
-        "symbol": "FCX"
+        "name": "Ecolab Inc.",
+        "symbol": "ECL"
       }
     ]
   },
-  "market_weight": 0.0375,
-  "change_pct": 0.54,
-  "insights": "The Materials sector logged a modest daily gain of 0.54%, though underlying technical indicators suggest today's upward movement may lack strong institutional conviction. An RSI of 44.14 reflects subdued, neutral-to-bearish momentum, indicating that the session's uptick has yet to reverse broader price weakness. More critically, the Money Flow Index (MFI) at 23.90 sits near oversold territory, pointing to significant recent capital outflows. Coupled with an On-Balance Volume (OBV) baseline of 49.7 million, this divergence between positive daily price action and depressed volume metrics suggests today's performance represents a brief period of consolidation rather than a high-conviction trend reversal.",
+  "market_weight": 0.0867,
+  "change_pct": 1.84,
+  "insights": "Commentary could not be generated due to a persistent network error.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780012800000,
-        51.35
-      ],
-      [
-        1780099200000,
-        null
-      ],
-      [
-        1780185600000,
-        null
-      ],
       [
         1780272000000,
         49.38
@@ -746,22 +734,22 @@
       ],
       [
         1795564800000,
+        50.42
+      ],
+      [
+        1795651200000,
+        null
+      ],
+      [
+        1795737600000,
+        55.32
+      ],
+      [
+        1795824000000,
         null
       ]
     ],
     "mfi": [
-      [
-        1780012800000,
-        55.6
-      ],
-      [
-        1780099200000,
-        null
-      ],
-      [
-        1780185600000,
-        null
-      ],
       [
         1780272000000,
         44.83
@@ -1472,22 +1460,22 @@
       ],
       [
         1795564800000,
+        34.03
+      ],
+      [
+        1795651200000,
+        null
+      ],
+      [
+        1795737600000,
+        41.83
+      ],
+      [
+        1795824000000,
         null
       ]
     ],
     "obv": [
-      [
-        1780012800000,
-        79304756.0
-      ],
-      [
-        1780099200000,
-        null
-      ],
-      [
-        1780185600000,
-        null
-      ],
       [
         1780272000000,
         54837306.0
@@ -2198,6 +2186,18 @@
       ],
       [
         1795564800000,
+        64028690.0
+      ],
+      [
+        1795651200000,
+        null
+      ],
+      [
+        1795737600000,
+        74573990.0
+      ],
+      [
+        1795824000000,
         null
       ]
     ]
@@ -2250,7 +2250,7 @@
     -1.5,
     0.54,
     -7.45,
-    3.79,
+    7.88,
     null,
     null,
     null,

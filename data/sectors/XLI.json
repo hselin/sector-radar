@@ -1,7 +1,7 @@
 {
   "sector": "Industrials",
   "profile": {
-    "description": "The Industrials sector encompasses companies involved in manufacturing capital goods, providing transportation services, and offering commercial and professional services.",
+    "description": "The Industrials sector encompasses companies involved in aerospace and defense, industrial machinery, construction, logistics, and professional services.",
     "marketSizeUSD": "5.5T",
     "constituentCount": 78,
     "topHoldings": [
@@ -19,23 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.0825,
-  "change_pct": -0.53,
-  "insights": "The Industrials sector experienced a modest pullback today, declining -0.53% as short-term selling pressure dominated trading. Momentum leans moderately bearish with an RSI of 42.50, while a depressed Money Flow Index (MFI) of 24.07 signals near-oversold conditions driven by recent capital outflows. However, with the On-Balance Volume (OBV) holding a solid positive baseline at 121.36 million, the underlying volume structure remains intact, suggesting today\u2019s drop reflects short-term consolidation and potential selling exhaustion rather than a fundamental shift in broader institutional support.",
+  "market_weight": 0.0733,
+  "change_pct": 1.6,
+  "insights": "The Industrials sector posted a solid session today, advancing 1.60%, though underlying technical indicators suggest a balanced, cautious market sentiment rather than an aggressive breakout. The Relative Strength Index (RSI) at 49.70 sits virtually at the neutral midpoint, indicating the sector is neither overbought nor oversold and has structural room to move in either direction. Meanwhile, a Money Flow Index (MFI) of 41.41 points to relatively muted buying pressure and mild capital outflow on broader frames, suggesting that today\u2019s price gain has not yet triggered strong institutional accumulation. Supported by an On-Balance Volume (OBV) baseline of 141.2 million, today's move reads as a healthy relief bounce within an ongoing consolidation phase, requiring sustained volume expansion in upcoming sessions to confirm a stronger bullish trend.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780012800000,
-        52.47
-      ],
-      [
-        1780099200000,
-        null
-      ],
-      [
-        1780185600000,
-        null
-      ],
       [
         1780272000000,
         50.49
@@ -746,22 +734,22 @@
       ],
       [
         1795564800000,
+        45.04
+      ],
+      [
+        1795651200000,
+        null
+      ],
+      [
+        1795737600000,
+        49.7
+      ],
+      [
+        1795824000000,
         null
       ]
     ],
     "mfi": [
-      [
-        1780012800000,
-        50.23
-      ],
-      [
-        1780099200000,
-        null
-      ],
-      [
-        1780185600000,
-        null
-      ],
       [
         1780272000000,
         44.0
@@ -1472,22 +1460,22 @@
       ],
       [
         1795564800000,
+        35.57
+      ],
+      [
+        1795651200000,
+        null
+      ],
+      [
+        1795737600000,
+        41.41
+      ],
+      [
+        1795824000000,
         null
       ]
     ],
     "obv": [
-      [
-        1780012800000,
-        147962215.0
-      ],
-      [
-        1780099200000,
-        null
-      ],
-      [
-        1780185600000,
-        null
-      ],
       [
         1780272000000,
         140678495.0
@@ -2198,6 +2186,18 @@
       ],
       [
         1795564800000,
+        134417091.0
+      ],
+      [
+        1795651200000,
+        null
+      ],
+      [
+        1795737600000,
+        141201391.0
+      ],
+      [
+        1795824000000,
         null
       ]
     ]
@@ -2250,7 +2250,7 @@
     -2.83,
     3.76,
     -7.35,
-    3.35,
+    5.88,
     null,
     null,
     null,

@@ -1,7 +1,7 @@
 {
   "sector": "Financials",
   "profile": {
-    "description": "The Financials sector encompasses companies involved in banking, mortgage finance, consumer finance, investment banking, asset management, and insurance.",
+    "description": "The Financials sector encompasses companies involved in banking, mortgage finance, consumer finance, specialized finance, investment banking, brokerage, asset management, insurance, and financial transaction processing services.",
     "marketSizeUSD": "9.5T",
     "constituentCount": 72,
     "topHoldings": [
@@ -14,28 +14,16 @@
         "symbol": "JPM"
       },
       {
-        "name": "Bank of America Corporation",
-        "symbol": "BAC"
+        "name": "Visa Inc.",
+        "symbol": "V"
       }
     ]
   },
-  "market_weight": 0.1424,
-  "change_pct": 0.83,
-  "insights": "The Financials sector demonstrated solid short-term strength today, advancing by 0.83%, though underlying technicals suggest a broader consolidation phase rather than an aggressive breakout. The Relative Strength Index (RSI) at 47.14 indicates neutral price momentum, while the Money Flow Index (MFI) at 39.18 signals that volume-weighted buying pressure remains subdued, pointing to a slight disconnect between today's price gain and recent capital inflows. Meanwhile, an On-Balance Volume (OBV) of approximately 201.4 million reflects a stable foundation of cumulative volume, suggesting that while structural market participation remains intact, the sector requires a stronger influx of buying volume to confirm a sustained bullish reversal.",
+  "market_weight": 0.1267,
+  "change_pct": 1.15,
+  "insights": "The Financials sector posted a solid gain of 1.15% today, supported by constructive underlying technical indicators. Both the Relative Strength Index (RSI) at 53.10 and the Money Flow Index (MFI) at 52.99 hover just above their neutral 50-midpoints, signaling steady bullish momentum and balanced capital inflows without entering overbought territory. This modest upward trajectory is further validated by a robust On-Balance Volume (OBV) of 261.94 million, confirming that today\u2019s price appreciation is backed by healthy cumulative volume. Overall, the technical setup reflects a sustainable, broad-based rally with stable buying interest and room for near-term upside.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780012800000,
-        51.35
-      ],
-      [
-        1780099200000,
-        null
-      ],
-      [
-        1780185600000,
-        null
-      ],
       [
         1780272000000,
         49.51
@@ -746,22 +734,22 @@
       ],
       [
         1795564800000,
+        49.47
+      ],
+      [
+        1795651200000,
+        null
+      ],
+      [
+        1795737600000,
+        53.1
+      ],
+      [
+        1795824000000,
         null
       ]
     ],
     "mfi": [
-      [
-        1780012800000,
-        50.36
-      ],
-      [
-        1780099200000,
-        null
-      ],
-      [
-        1780185600000,
-        null
-      ],
       [
         1780272000000,
         49.97
@@ -1472,22 +1460,22 @@
       ],
       [
         1795564800000,
+        48.06
+      ],
+      [
+        1795651200000,
+        null
+      ],
+      [
+        1795737600000,
+        52.99
+      ],
+      [
+        1795824000000,
         null
       ]
     ],
     "obv": [
-      [
-        1780012800000,
-        198631440.0
-      ],
-      [
-        1780099200000,
-        null
-      ],
-      [
-        1780185600000,
-        null
-      ],
       [
         1780272000000,
         164374300.0
@@ -2198,6 +2186,18 @@
       ],
       [
         1795564800000,
+        240084882.0
+      ],
+      [
+        1795651200000,
+        null
+      ],
+      [
+        1795737600000,
+        261943882.0
+      ],
+      [
+        1795824000000,
         null
       ]
     ]
@@ -2250,7 +2250,7 @@
     1.15,
     2.66,
     -7.0,
-    2.82,
+    4.75,
     null,
     null,
     null,

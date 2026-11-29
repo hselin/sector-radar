@@ -1,7 +1,7 @@
 {
   "sector": "Consumer Discretionary",
   "profile": {
-    "description": "The Consumer Discretionary sector encompasses businesses selling non-essential products and services, such as retail, automobiles, apparel, and leisure, whose demand depends heavily on overall economic conditions and consumer confidence.",
+    "description": "The Consumer Discretionary sector comprises businesses that produce non-essential goods and services whose demand is driven by consumer spending and economic cycles.",
     "marketSizeUSD": "11.5T",
     "constituentCount": 52,
     "topHoldings": [
@@ -19,23 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.1724,
-  "change_pct": 0.68,
-  "insights": "The Consumer Discretionary sector posted a modest gain of 0.68% today, displaying near-term price stability despite underlying technical divergence. An RSI of 52.03 reflects a neutral momentum environment, aligning with today's mild upward move. However, volume-based indicators suggest underlying caution: the Money Flow Index (MFI) at 30.29 sits near oversold territory, highlighting weak capital inflows, while a deeply negative On-Balance Volume (OBV) of -60,025,982 underscores persistent historical distribution. Taken together, this data indicates that today's positive price performance lacks robust institutional volume support, suggesting the sector's gain may be a low-conviction bounce rather than the start of a sustained bullish trend.",
+  "market_weight": 0.1533,
+  "change_pct": 2.11,
+  "insights": "The Consumer Discretionary sector demonstrated strong short-term momentum today with a robust 2.11% gain, supported by an RSI of 56.57 that indicates healthy, non-overbought bullish price action. However, underlying technicals suggest a divergence: a sluggish Money Flow Index (MFI) of 39.39 alongside a deeply negative On-Balance Volume (OBV) of -63.1 million reveals that today's rally lacked broad-based institutional volume support and occurred against a backdrop of broader distribution. While the price action is encouraging, investors should look for confirming volume expansion in upcoming sessions to validate the sustainability of this upward move beyond a short-term relief bounce.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780012800000,
-        59.62
-      ],
-      [
-        1780099200000,
-        null
-      ],
-      [
-        1780185600000,
-        null
-      ],
       [
         1780272000000,
         49.54
@@ -746,22 +734,22 @@
       ],
       [
         1795564800000,
+        51.5
+      ],
+      [
+        1795651200000,
+        null
+      ],
+      [
+        1795737600000,
+        56.57
+      ],
+      [
+        1795824000000,
         null
       ]
     ],
     "mfi": [
-      [
-        1780012800000,
-        56.39
-      ],
-      [
-        1780099200000,
-        null
-      ],
-      [
-        1780185600000,
-        null
-      ],
       [
         1780272000000,
         53.71
@@ -1472,22 +1460,22 @@
       ],
       [
         1795564800000,
+        33.29
+      ],
+      [
+        1795651200000,
+        null
+      ],
+      [
+        1795737600000,
+        39.39
+      ],
+      [
+        1795824000000,
         null
       ]
     ],
     "obv": [
-      [
-        1780012800000,
-        4109442.0
-      ],
-      [
-        1780099200000,
-        null
-      ],
-      [
-        1780185600000,
-        null
-      ],
       [
         1780272000000,
         -6779702.0
@@ -2198,6 +2186,18 @@
       ],
       [
         1795564800000,
+        -68605582.0
+      ],
+      [
+        1795651200000,
+        null
+      ],
+      [
+        1795737600000,
+        -63103982.0
+      ],
+      [
+        1795824000000,
         null
       ]
     ]
@@ -2250,7 +2250,7 @@
     1.91,
     2.04,
     -6.27,
-    4.68,
+    6.68,
     null,
     null,
     null,
