@@ -1,7 +1,7 @@
 {
   "sector": "Real Estate",
   "profile": {
-    "description": "The Real Estate sector includes Real Estate Investment Trusts (REITs) across various property sectors as well as real estate management and development companies.",
+    "description": "The Real Estate sector comprises companies involved in real estate development, operation, and management, as well as Equity Real Estate Investment Trusts.",
     "marketSizeUSD": "1.5T",
     "constituentCount": 31,
     "topHoldings": [
@@ -19,31 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.0212,
-  "change_pct": 0.64,
-  "insights": "The Real Estate sector demonstrated modest strength today, edging up by 0.64% as positive sentiment returned to the space. Technical indicators point to a stable, neutral-to-bullish market structure: an RSI of 57.26 reflects healthy, steady momentum with plenty of room to run before hitting overbought levels. However, the Money Flow Index (MFI) sitting at a balanced 45.09 suggests that today\u2019s gains were driven more by light selling pressure than aggressive buying volume, a trend further supported by an On-Balance Volume (OBV) of 111.77M which indicates solid baseline accumulation rather than a high-volume breakout. Overall, the sector appears to be in a healthy consolidation phase with a slight upward bias, though sustained momentum will require stronger capital inflows in the coming sessions.",
+  "market_weight": 0.0202,
+  "change_pct": 0.23,
+  "insights": "The Real Estate sector posted a modest gain of 0.23% today, reflecting a period of quiet consolidation rather than strong directional momentum. Technical indicators align with this neutral stance; an RSI of 54.56 places the sector squarely in middle-ground territory, indicating balanced buying and selling pressure. However, the Money Flow Index (MFI) at 38.44 points to relatively muted volume-weighted capital inflows, suggesting that institutional interest remains cautious despite the positive daily finish. Meanwhile, a solid On-Balance Volume (OBV) baseline of 100.7 million indicates underlying volume stability, implying that investors are holding current positions while awaiting clearer macroeconomic catalysts.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780272000000,
-        41.34
-      ],
-      [
-        1780358400000,
-        44.37
-      ],
-      [
-        1780444800000,
-        44.65
-      ],
-      [
-        1780531200000,
-        55.4
-      ],
-      [
-        1780617600000,
-        58.34
-      ],
       [
         1780704000000,
         null
@@ -747,29 +727,29 @@
       [
         1795824000000,
         null
+      ],
+      [
+        1795910400000,
+        null
+      ],
+      [
+        1795996800000,
+        52.47
+      ],
+      [
+        1796083200000,
+        51.15
+      ],
+      [
+        1796169600000,
+        53.58
+      ],
+      [
+        1796256000000,
+        54.56
       ]
     ],
     "mfi": [
-      [
-        1780272000000,
-        45.39
-      ],
-      [
-        1780358400000,
-        44.73
-      ],
-      [
-        1780444800000,
-        52.96
-      ],
-      [
-        1780531200000,
-        60.44
-      ],
-      [
-        1780617600000,
-        68.06
-      ],
       [
         1780704000000,
         null
@@ -1473,29 +1453,29 @@
       [
         1795824000000,
         null
+      ],
+      [
+        1795910400000,
+        null
+      ],
+      [
+        1795996800000,
+        35.16
+      ],
+      [
+        1796083200000,
+        33.77
+      ],
+      [
+        1796169600000,
+        32.71
+      ],
+      [
+        1796256000000,
+        38.44
       ]
     ],
     "obv": [
-      [
-        1780272000000,
-        145890312.0
-      ],
-      [
-        1780358400000,
-        151784500.0
-      ],
-      [
-        1780444800000,
-        157419170.0
-      ],
-      [
-        1780531200000,
-        162596280.0
-      ],
-      [
-        1780617600000,
-        167798791.0
-      ],
       [
         1780704000000,
         null
@@ -2199,6 +2179,26 @@
       [
         1795824000000,
         null
+      ],
+      [
+        1795910400000,
+        null
+      ],
+      [
+        1795996800000,
+        102578188.0
+      ],
+      [
+        1796083200000,
+        92019388.0
+      ],
+      [
+        1796169600000,
+        94784399.0
+      ],
+      [
+        1796256000000,
+        100702325.0
       ]
     ]
   },
@@ -2251,7 +2251,7 @@
     0.84,
     -4.3,
     3.96,
-    null,
+    -0.52,
     null,
     null,
     null
