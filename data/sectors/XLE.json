@@ -1,9 +1,9 @@
 {
   "sector": "Energy",
   "profile": {
-    "description": "The Energy sector includes companies engaged in the exploration, production, refining, marketing, and transportation of oil, natural gas, and consumable fuels, as well as energy equipment and services.",
-    "marketSizeUSD": "6.0T",
-    "constituentCount": 23,
+    "description": "The Energy sector encompasses companies involved in the exploration, production, refining, marketing, and transportation of oil, natural gas, and coal, as well as related equipment and services.",
+    "marketSizeUSD": "1.7T",
+    "constituentCount": 22,
     "topHoldings": [
       {
         "name": "Exxon Mobil Corporation",
@@ -19,19 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.0809,
-  "change_pct": -1.69,
+  "market_weight": 0.0248,
+  "change_pct": 0.14,
   "insights": "Commentary could not be generated due to a persistent network error.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         51.3
@@ -747,17 +739,17 @@
       [
         1796256000000,
         48.33
+      ],
+      [
+        1796342400000,
+        48.76
+      ],
+      [
+        1796428800000,
+        null
       ]
     ],
     "mfi": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         41.69
@@ -1473,17 +1465,17 @@
       [
         1796256000000,
         39.39
+      ],
+      [
+        1796342400000,
+        34.3
+      ],
+      [
+        1796428800000,
+        null
       ]
     ],
     "obv": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         1152308371.0
@@ -2199,6 +2191,14 @@
       [
         1796256000000,
         1353606004.0
+      ],
+      [
+        1796342400000,
+        1376388204.0
+      ],
+      [
+        1796428800000,
+        null
       ]
     ]
   },
@@ -2251,7 +2251,7 @@
     5.42,
     -6.85,
     1.92,
-    1.86,
+    2.01,
     null,
     null,
     null

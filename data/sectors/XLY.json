@@ -1,9 +1,9 @@
 {
   "sector": "Consumer Discretionary",
   "profile": {
-    "description": "The Consumer Discretionary sector comprises businesses that produce non-essential goods and services whose demand is driven by consumer spending and economic cycles.",
-    "marketSizeUSD": "11.5T",
-    "constituentCount": 52,
+    "description": "The Consumer Discretionary sector comprises businesses that manufacture non-essential goods and provide non-essential services, whose demand fluctuates based on consumer income and economic cycles.",
+    "marketSizeUSD": "10.5T",
+    "constituentCount": 53,
     "topHoldings": [
       {
         "name": "Amazon.com, Inc.",
@@ -19,19 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.155,
-  "change_pct": -0.6,
-  "insights": "Commentary could not be generated due to a persistent network error.",
+  "market_weight": 0.1533,
+  "change_pct": -0.67,
+  "insights": "The Consumer Discretionary sector experienced a modest pullback today, closing down 0.67% amid broader market consolidation. While a Relative Strength Index (RSI) of 54.90 indicates that medium-term price momentum remains fundamentally intact and holding above neutral levels, volume-based metrics signal underlying technical weakness. The Money Flow Index (MFI) at 46.86 reflects mild net capital outflows, while the deeply negative On-Balance Volume (OBV) of -52.67M confirms sustained institutional distribution on down-days. Ultimately, today's loss highlights a sector contending with persistent supply pressure, suggesting that despite stable price action, persistent volume distribution may cap near-term upside potential.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         41.91
@@ -747,17 +739,17 @@
       [
         1796256000000,
         57.34
+      ],
+      [
+        1796342400000,
+        54.9
+      ],
+      [
+        1796428800000,
+        null
       ]
     ],
     "mfi": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         50.18
@@ -1473,17 +1465,17 @@
       [
         1796256000000,
         47.06
+      ],
+      [
+        1796342400000,
+        46.86
+      ],
+      [
+        1796428800000,
+        null
       ]
     ],
     "obv": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         -17090858.0
@@ -2199,6 +2191,14 @@
       [
         1796256000000,
         -46098318.0
+      ],
+      [
+        1796342400000,
+        -52669118.0
+      ],
+      [
+        1796428800000,
+        null
       ]
     ]
   },
@@ -2251,7 +2251,7 @@
     2.04,
     -6.27,
     6.68,
-    0.66,
+    -0.02,
     null,
     null,
     null

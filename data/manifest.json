@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-04T10:38:28.779190Z",
+  "lastUpdated": "2026-12-06T02:13:56.832297Z",
   "overallMarket": {
     "profile": {
-      "description": "The S&P 500 is a benchmark stock market index tracking the performance of 500 of the largest publicly traded companies in the United States.",
+      "description": "The S&P 500 is a market-capitalization-weighted index tracking the performance of 500 of the largest publicly traded companies in the United States.",
       "marketSizeUSD": "46.0T",
       "constituentCount": 503,
       "topHoldings": [
@@ -20,18 +20,10 @@
         }
       ]
     },
-    "commentary": "Commentary could not be generated due to a persistent network error.",
-    "change_pct": 0.04,
+    "commentary": "Broad market indexes experienced a notable pullback today, declining 1.50% as selling pressure controlled the session. Despite the sharp daily drop, the Relative Strength Index (RSI) at 53.70 suggests that broader price momentum remains in neutral territory, indicating the macro trend has not fully broken down. However, a sub-40 Money Flow Index (MFI) of 38.72 highlights an acceleration in capital outflows, while an On-Balance Volume (OBV) of over 484 million reflects sustained selling volume, pointing to an active phase of distribution and fading short-term buying enthusiasm. Overall, the technical landscape suggests that while the broader market isn't yet oversold, sentiment has turned increasingly cautious as institutional investors de-risk, signaling potential for further near-term consolidation.",
+    "change_pct": -1.5,
     "technicalIndicators": {
       "rsi": [
-        [
-          1780790400000,
-          null
-        ],
-        [
-          1780876800000,
-          50.76
-        ],
         [
           1780963200000,
           48.97
@@ -746,18 +738,18 @@
         ],
         [
           1796342400000,
+          53.7
+        ],
+        [
+          1796428800000,
+          null
+        ],
+        [
+          1796515200000,
           null
         ]
       ],
       "mfi": [
-        [
-          1780790400000,
-          null
-        ],
-        [
-          1780876800000,
-          57.59
-        ],
         [
           1780963200000,
           54.62
@@ -1472,18 +1464,18 @@
         ],
         [
           1796342400000,
+          38.72
+        ],
+        [
+          1796428800000,
+          null
+        ],
+        [
+          1796515200000,
           null
         ]
       ],
       "obv": [
-        [
-          1780790400000,
-          null
-        ],
-        [
-          1780876800000,
-          1204541740.0
-        ],
         [
           1780963200000,
           1117036240.0
@@ -2198,6 +2190,14 @@
         ],
         [
           1796342400000,
+          484370151.0
+        ],
+        [
+          1796428800000,
+          null
+        ],
+        [
+          1796515200000,
           null
         ]
       ]
@@ -2251,7 +2251,7 @@
       2.59,
       -8.56,
       5.58,
-      1.49,
+      -0.03,
       null,
       null,
       null

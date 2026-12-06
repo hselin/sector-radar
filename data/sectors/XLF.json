@@ -1,8 +1,8 @@
 {
   "sector": "Financials",
   "profile": {
-    "description": "The Financials sector encompasses companies involved in banking, mortgage finance, consumer finance, specialized finance, investment banking, brokerage, asset management, insurance, and financial transaction processing services.",
-    "marketSizeUSD": "9.5T",
+    "description": "The Financials sector encompasses companies involved in banking, investment management, insurance, mortgage finance, and transaction processing services.",
+    "marketSizeUSD": "10.2T",
     "constituentCount": 72,
     "topHoldings": [
       {
@@ -19,19 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.128,
-  "change_pct": -1.32,
-  "insights": "Commentary could not be generated due to a persistent network error.",
+  "market_weight": 0.1489,
+  "change_pct": -0.27,
+  "insights": "The Financials sector experienced a minor pullback today, closing down 0.27% in what appears to be a broad consolidation phase. Technical indicators suggest a neutral-to-cautious near-term outlook: an RSI of 48.33 reflects balanced momentum hovering just below the mid-line, while a low Money Flow Index (MFI) of 35.28 points to muted buying pressure and moderate capital outflows. However, a healthy On-Balance Volume (OBV) of nearly 135 million indicates that broader cumulative volume remains intact, suggesting today's dip is a routine pause rather than a sign of systemic institutional distribution. Overall, the sector appears range-bound, awaiting a fresh catalyst to dictate its next directional move.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         54.37
@@ -747,17 +739,17 @@
       [
         1796256000000,
         49.31
+      ],
+      [
+        1796342400000,
+        48.33
+      ],
+      [
+        1796428800000,
+        null
       ]
     ],
     "mfi": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         44.43
@@ -1473,17 +1465,17 @@
       [
         1796256000000,
         34.71
+      ],
+      [
+        1796342400000,
+        35.28
+      ],
+      [
+        1796428800000,
+        null
       ]
     ],
     "obv": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         214908927.0
@@ -2199,6 +2191,14 @@
       [
         1796256000000,
         170290845.0
+      ],
+      [
+        1796342400000,
+        134956045.0
+      ],
+      [
+        1796428800000,
+        null
       ]
     ]
   },
@@ -2251,7 +2251,7 @@
     2.66,
     -7.0,
     4.75,
-    -0.97,
+    -1.24,
     null,
     null,
     null

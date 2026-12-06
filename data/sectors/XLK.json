@@ -1,9 +1,9 @@
 {
   "sector": "Information Technology",
   "profile": {
-    "description": "The Information Technology sector comprises companies that develop software, hardware, semiconductors, and provide related technology services.",
-    "marketSizeUSD": "16.0T",
-    "constituentCount": 65,
+    "description": "The Information Technology sector comprises companies that develop software, manufacture hardware and semiconductors, and provide IT services.",
+    "marketSizeUSD": "15.2T",
+    "constituentCount": 67,
     "topHoldings": [
       {
         "name": "Microsoft Corporation",
@@ -19,19 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.2156,
-  "change_pct": 2.2,
-  "insights": "Commentary could not be generated due to a persistent network error.",
+  "market_weight": 0.2219,
+  "change_pct": -3.66,
+  "insights": "The Information Technology sector suffered a sharp retreat today, declining by -3.66% as intense selling pressure weighed on tech equities. Technical metrics confirm accelerating downside momentum, with the Relative Strength Index (RSI) dropping to 43.37\u2014signaling growing bearish sentiment, though it remains above the oversold threshold (<30), suggesting potential room for further downside. This negative price action is backed by strong volume indicators: a Money Flow Index (MFI) of 37.61 points to notable capital outflows from the sector, while an On-Balance Volume (OBV) of 321.08M confirms high-volume distribution, indicating solid institutional conviction behind today's drawdown rather than a low-volume anomaly.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         56.11
@@ -747,17 +739,17 @@
       [
         1796256000000,
         48.52
+      ],
+      [
+        1796342400000,
+        43.37
+      ],
+      [
+        1796428800000,
+        null
       ]
     ],
     "mfi": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         59.61
@@ -1473,17 +1465,17 @@
       [
         1796256000000,
         38.2
+      ],
+      [
+        1796342400000,
+        37.61
+      ],
+      [
+        1796428800000,
+        null
       ]
     ],
     "obv": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         482574650.0
@@ -2199,6 +2191,14 @@
       [
         1796256000000,
         335052539.0
+      ],
+      [
+        1796342400000,
+        321079139.0
+      ],
+      [
+        1796428800000,
+        null
       ]
     ]
   },
@@ -2251,7 +2251,7 @@
     3.36,
     -12.49,
     7.48,
-    4.23,
+    0.41,
     null,
     null,
     null

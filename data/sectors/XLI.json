@@ -1,8 +1,8 @@
 {
   "sector": "Industrials",
   "profile": {
-    "description": "The Industrials sector encompasses companies involved in aerospace and defense, industrial machinery, construction, logistics, and professional services.",
-    "marketSizeUSD": "5.5T",
+    "description": "The Industrials sector encompasses companies involved in capital goods, transportation services, and commercial and professional services.",
+    "marketSizeUSD": "5.2T",
     "constituentCount": 78,
     "topHoldings": [
       {
@@ -19,19 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.0741,
-  "change_pct": 0.9,
-  "insights": "Commentary could not be generated due to a persistent network error.",
+  "market_weight": 0.0759,
+  "change_pct": -0.96,
+  "insights": "The Industrials sector experienced a modest pullback today, closing down 0.96%, though underlying technicals suggest this decline represents a healthy consolidation within a broader constructive trend rather than a structural reversal. The Relative Strength Index (RSI) at 56.65 indicates that medium-term bullish momentum remains intact, while a Money Flow Index (MFI) of 45.89 reflects balanced, neutral volume pressure matching today's light capital outflows. Furthermore, a strong On-Balance Volume (OBV) of approximately 159.9 million highlights robust cumulative accumulation over recent sessions, signaling that institutional support remains firm despite the single-day dip.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         52.05
@@ -747,17 +739,17 @@
       [
         1796256000000,
         60.13
+      ],
+      [
+        1796342400000,
+        56.65
+      ],
+      [
+        1796428800000,
+        null
       ]
     ],
     "mfi": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         58.34
@@ -1473,17 +1465,17 @@
       [
         1796256000000,
         46.72
+      ],
+      [
+        1796342400000,
+        45.89
+      ],
+      [
+        1796428800000,
+        null
       ]
     ],
     "obv": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         135005204.0
@@ -2199,6 +2191,14 @@
       [
         1796256000000,
         168699725.0
+      ],
+      [
+        1796342400000,
+        159896525.0
+      ],
+      [
+        1796428800000,
+        null
       ]
     ]
   },
@@ -2251,7 +2251,7 @@
     3.76,
     -7.35,
     5.88,
-    4.07,
+    3.07,
     null,
     null,
     null

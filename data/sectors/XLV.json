@@ -1,8 +1,8 @@
 {
   "sector": "Health Care",
   "profile": {
-    "description": "The Health Care sector encompasses companies providing medical services, manufacturing medical equipment or drugs, providing medical insurance, or facilitating healthcare delivery.",
-    "marketSizeUSD": "6.2T",
+    "description": "The Health Care sector encompasses companies involved in pharmaceuticals, biotechnology, medical technology, healthcare services, and equipment manufacturing.",
+    "marketSizeUSD": "6.5T",
     "constituentCount": 64,
     "topHoldings": [
       {
@@ -19,15 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.0836,
-  "change_pct": -1.09,
-  "insights": "The Health Care sector experienced downside pressure today, retreating -1.09% as selling volume dominated the session. Technically, while the Relative Strength Index (RSI) at 50.53 reflects neutral price momentum, volume-weighted metrics reveal underlying structural weakness. The Money Flow Index (MFI) at 35.81 indicates notable capital outflow\u2014nearing oversold territory\u2014while a deeply negative On-Balance Volume (OBV) of -123.88 million confirms sustained institutional distribution over recent sessions. Overall, today's pullback highlights a volume-backed shift in sentiment, suggesting investors are actively paring back exposure despite broader price consolidation.",
+  "market_weight": 0.0949,
+  "change_pct": 1.57,
+  "insights": "The Health Care sector demonstrated solid daily momentum with a 1.57% gain, supported by a Relative Strength Index (RSI) of 55.38 that reflects healthy, moderate buying pressure with room for further upside before reaching overbought levels. However, underlying volume metrics urge caution: the Money Flow Index (MFI) at 41.01 points to relatively weak capital inflows, while a deeply negative On-Balance Volume (OBV) of -113.0M indicates that broader, long-term selling pressure remains intact. Overall, while today\u2019s price action marks a strong short-term bounce, the divergence between rising prices and subdued volume suggests the sector needs stronger institutional buying confirmation to sustain a broader trend reversal.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         62.7
@@ -746,14 +742,14 @@
       ],
       [
         1796342400000,
+        55.38
+      ],
+      [
+        1796428800000,
         null
       ]
     ],
     "mfi": [
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         64.45
@@ -1472,14 +1468,14 @@
       ],
       [
         1796342400000,
+        41.01
+      ],
+      [
+        1796428800000,
         null
       ]
     ],
     "obv": [
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         -59029300.0
@@ -2198,6 +2194,10 @@
       ],
       [
         1796342400000,
+        -113007745.0
+      ],
+      [
+        1796428800000,
         null
       ]
     ]
@@ -2251,7 +2251,7 @@
     2.19,
     -6.15,
     3.93,
-    -0.91,
+    0.64,
     null,
     null,
     null

@@ -1,7 +1,7 @@
 {
   "sector": "Real Estate",
   "profile": {
-    "description": "The Real Estate sector comprises companies involved in real estate development, operation, and management, as well as Equity Real Estate Investment Trusts.",
+    "description": "The Real Estate sector comprises companies involved in real estate development, management, and operation, as well as Equity Real Estate Investment Trusts.",
     "marketSizeUSD": "1.5T",
     "constituentCount": 31,
     "topHoldings": [
@@ -19,19 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.0202,
-  "change_pct": 0.23,
-  "insights": "The Real Estate sector posted a modest gain of 0.23% today, reflecting a period of quiet consolidation rather than strong directional momentum. Technical indicators align with this neutral stance; an RSI of 54.56 places the sector squarely in middle-ground territory, indicating balanced buying and selling pressure. However, the Money Flow Index (MFI) at 38.44 points to relatively muted volume-weighted capital inflows, suggesting that institutional interest remains cautious despite the positive daily finish. Meanwhile, a solid On-Balance Volume (OBV) baseline of 100.7 million indicates underlying volume stability, implying that investors are holding current positions while awaiting clearer macroeconomic catalysts.",
+  "market_weight": 0.0219,
+  "change_pct": 1.02,
+  "insights": "Commentary could not be generated due to a persistent network error.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         50.36
@@ -747,17 +739,17 @@
       [
         1796256000000,
         54.56
+      ],
+      [
+        1796342400000,
+        58.76
+      ],
+      [
+        1796428800000,
+        null
       ]
     ],
     "mfi": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         59.92
@@ -1473,17 +1465,17 @@
       [
         1796256000000,
         38.44
+      ],
+      [
+        1796342400000,
+        43.39
+      ],
+      [
+        1796428800000,
+        null
       ]
     ],
     "obv": [
-      [
-        1780704000000,
-        null
-      ],
-      [
-        1780790400000,
-        null
-      ],
       [
         1780876800000,
         162853786.0
@@ -2199,6 +2191,14 @@
       [
         1796256000000,
         100702325.0
+      ],
+      [
+        1796342400000,
+        106021325.0
+      ],
+      [
+        1796428800000,
+        null
       ]
     ]
   },
@@ -2251,7 +2251,7 @@
     0.84,
     -4.3,
     3.96,
-    -0.52,
+    0.5,
     null,
     null,
     null
