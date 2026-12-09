@@ -19,27 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.1474,
-  "change_pct": -0.27,
-  "insights": "The Financials sector experienced a minor pullback today, closing down 0.27% in what appears to be a broad consolidation phase. Technical indicators suggest a neutral-to-cautious near-term outlook: an RSI of 48.33 reflects balanced momentum hovering just below the mid-line, while a low Money Flow Index (MFI) of 35.28 points to muted buying pressure and moderate capital outflows. However, a healthy On-Balance Volume (OBV) of nearly 135 million indicates that broader cumulative volume remains intact, suggesting today's dip is a routine pause rather than a sign of systemic institutional distribution. Overall, the sector appears range-bound, awaiting a fresh catalyst to dictate its next directional move.",
+  "market_weight": 0.139,
+  "change_pct": 0.21,
+  "insights": "The Financials sector posted a modest daily gain of 0.21%, signaling a period of cautious consolidation rather than a strong directional breakout. Technical indicators reinforce this muted sentiment: an RSI of 47.94 sits firmly in neutral territory, while a subdued Money Flow Index (MFI) of 37.32 indicates that buying pressure and capital inflows remain weak despite the slight price uptick. Although the On-Balance Volume (OBV) of 142.14 million reflects a stable liquidity baseline, the divergence between positive price action and lower money flow suggests a lack of aggressive institutional buying conviction. Overall, technicals point to a sector currently in a holding pattern, awaiting stronger macroeconomic catalysts before committing to its next major trend.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780876800000,
-        54.37
-      ],
-      [
-        1780963200000,
-        58.77
-      ],
-      [
-        1781049600000,
-        56.04
-      ],
-      [
-        1781136000000,
-        59.48
-      ],
       [
         1781222400000,
         64.94
@@ -747,25 +731,25 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        47.03
+      ],
+      [
+        1796688000000,
+        47.94
+      ],
+      [
+        1796774400000,
+        null
       ]
     ],
     "mfi": [
-      [
-        1780876800000,
-        44.43
-      ],
-      [
-        1780963200000,
-        52.0
-      ],
-      [
-        1781049600000,
-        50.98
-      ],
-      [
-        1781136000000,
-        52.14
-      ],
       [
         1781222400000,
         54.62
@@ -1473,25 +1457,25 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        36.01
+      ],
+      [
+        1796688000000,
+        37.32
+      ],
+      [
+        1796774400000,
+        null
       ]
     ],
     "obv": [
-      [
-        1780876800000,
-        214908927.0
-      ],
-      [
-        1780963200000,
-        256563151.0
-      ],
-      [
-        1781049600000,
-        225867020.0
-      ],
-      [
-        1781136000000,
-        266976330.0
-      ],
       [
         1781222400000,
         317036802.0
@@ -2199,6 +2183,22 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        106673745.0
+      ],
+      [
+        1796688000000,
+        142140245.0
+      ],
+      [
+        1796774400000,
+        null
       ]
     ]
   },
@@ -2252,7 +2252,7 @@
     -7.0,
     4.75,
     -1.24,
-    null,
+    -0.14,
     null,
     null
   ]

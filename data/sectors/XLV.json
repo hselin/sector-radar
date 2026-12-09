@@ -19,27 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.0939,
-  "change_pct": 1.57,
-  "insights": "The Health Care sector demonstrated solid daily momentum with a 1.57% gain, supported by a Relative Strength Index (RSI) of 55.38 that reflects healthy, moderate buying pressure with room for further upside before reaching overbought levels. However, underlying volume metrics urge caution: the Money Flow Index (MFI) at 41.01 points to relatively weak capital inflows, while a deeply negative On-Balance Volume (OBV) of -113.0M indicates that broader, long-term selling pressure remains intact. Overall, while today\u2019s price action marks a strong short-term bounce, the divergence between rising prices and subdued volume suggests the sector needs stronger institutional buying confirmation to sustain a broader trend reversal.",
+  "market_weight": 0.0886,
+  "change_pct": -0.13,
+  "insights": "The Health Care sector experienced a modest pullback today, dipping -0.13% in what appears to be a minor consolidation phase. Price momentum remains relatively stable, supported by a neutral RSI of 54.78, which indicates that the sector retains a slight bullish bias despite today's tick lower. However, volume-based indicators warrant a more cautious outlook: an MFI of 42.09 reflects lukewarm buying pressure, while a deeply negative OBV (-134.5M) highlights persistent net capital distribution across broader timeframes. Overall, while current price levels are holding steady, the sector likely requires a fresh influx of institutional buying volume to trigger a meaningful upward breakout.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780876800000,
-        62.7
-      ],
-      [
-        1780963200000,
-        66.47
-      ],
-      [
-        1781049600000,
-        60.56
-      ],
-      [
-        1781136000000,
-        63.11
-      ],
       [
         1781222400000,
         62.13
@@ -747,25 +731,25 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        55.3
+      ],
+      [
+        1796688000000,
+        54.78
+      ],
+      [
+        1796774400000,
+        null
       ]
     ],
     "mfi": [
-      [
-        1780876800000,
-        64.45
-      ],
-      [
-        1780963200000,
-        64.87
-      ],
-      [
-        1781049600000,
-        57.56
-      ],
-      [
-        1781136000000,
-        58.68
-      ],
       [
         1781222400000,
         59.41
@@ -1473,25 +1457,25 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        41.54
+      ],
+      [
+        1796688000000,
+        42.09
+      ],
+      [
+        1796774400000,
+        null
       ]
     ],
     "obv": [
-      [
-        1780876800000,
-        -59029300.0
-      ],
-      [
-        1780963200000,
-        -45915016.0
-      ],
-      [
-        1781049600000,
-        -57622674.0
-      ],
-      [
-        1781136000000,
-        -47077154.0
-      ],
       [
         1781222400000,
         -56107331.0
@@ -2199,6 +2183,22 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        -124425845.0
+      ],
+      [
+        1796688000000,
+        -134548045.0
+      ],
+      [
+        1796774400000,
+        null
       ]
     ]
   },
@@ -2252,7 +2252,7 @@
     -6.15,
     3.93,
     0.64,
-    null,
+    -0.15,
     null,
     null
   ]

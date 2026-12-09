@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T02:24:41.935055Z",
+  "lastUpdated": "2026-12-09T05:29:56.187054Z",
   "overallMarket": {
     "profile": {
       "description": "The S&P 500 is a market-capitalization-weighted index tracking the performance of 500 of the largest publicly traded companies in the United States.",
@@ -20,22 +20,10 @@
         }
       ]
     },
-    "commentary": "The broader equity market faced a notable pullback today, closing down 1.50% as risk-off sentiment took hold. Despite the decline, a Relative Strength Index (RSI) of 53.70 suggests that broader price momentum remains largely neutral, holding just above the mid-line and avoiding immediate oversold conditions. However, the Money Flow Index (MFI) at 38.72 paints a more cautious picture, indicating that volume-weighted capital outflows are accelerating and underlying selling pressure is outpacing price action alone. Supported by an On-Balance Volume (OBV) of 484,370,151, this technical divergence between stable price momentum and weakening volume dynamics points to institutional profit-taking, signaling a shift toward short-term risk aversion while broader structural support remains intact for now.",
-    "change_pct": -1.5,
+    "commentary": "The equity market posted a modest daily gain of 0.45%, reflecting a quiet, range-bound session defined by equilibrium between buyers and sellers. Technical indicators confirm a neutral momentum profile, with the Relative Strength Index (RSI) sitting at 51.40\u2014just above the midpoint, signaling a slight bullish bias without entering overbought territory. This balanced posture is corroborated by the Money Flow Index (MFI) at 48.51, which suggests near-equal buying and selling pressure based on volume-weighted price action. Meanwhile, an On-Balance Volume (OBV) of 477,966,551 demonstrates healthy underlying liquidity supporting current valuation levels. Overall, these figures point to a market in a healthy consolidation phase, where institutional sentiment remains cautious and participants await clearer fundamental catalysts to establish the next decisive trend.",
+    "change_pct": 0.45,
     "technicalIndicators": {
       "rsi": [
-        [
-          1780963200000,
-          48.97
-        ],
-        [
-          1781049600000,
-          40.72
-        ],
-        [
-          1781136000000,
-          50.29
-        ],
         [
           1781222400000,
           52.94
@@ -747,21 +735,21 @@
         [
           1796515200000,
           null
+        ],
+        [
+          1796601600000,
+          49.49
+        ],
+        [
+          1796688000000,
+          51.4
+        ],
+        [
+          1796774400000,
+          null
         ]
       ],
       "mfi": [
-        [
-          1780963200000,
-          54.62
-        ],
-        [
-          1781049600000,
-          47.12
-        ],
-        [
-          1781136000000,
-          50.3
-        ],
         [
           1781222400000,
           51.54
@@ -1473,21 +1461,21 @@
         [
           1796515200000,
           null
+        ],
+        [
+          1796601600000,
+          40.54
+        ],
+        [
+          1796688000000,
+          48.51
+        ],
+        [
+          1796774400000,
+          null
         ]
       ],
       "obv": [
-        [
-          1780963200000,
-          1117036240.0
-        ],
-        [
-          1781049600000,
-          1059262532.0
-        ],
-        [
-          1781136000000,
-          1145593032.0
-        ],
         [
           1781222400000,
           1200375596.0
@@ -2199,6 +2187,18 @@
         [
           1796515200000,
           null
+        ],
+        [
+          1796601600000,
+          444328951.0
+        ],
+        [
+          1796688000000,
+          477966551.0
+        ],
+        [
+          1796774400000,
+          null
         ]
       ]
     },
@@ -2252,7 +2252,7 @@
       -8.56,
       5.58,
       -0.03,
-      null,
+      -0.51,
       null,
       null
     ]

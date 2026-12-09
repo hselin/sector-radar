@@ -1,8 +1,8 @@
 {
   "sector": "Energy",
   "profile": {
-    "description": "The Energy sector encompasses companies involved in the exploration, production, refining, transportation, and equipment supply for oil, natural gas, and consumable fuels.",
-    "marketSizeUSD": "1.6T",
+    "description": "The Energy sector comprises companies engaged in the exploration, production, refining, storage, transportation, and equipment services of oil, natural gas, and consumable fuels.",
+    "marketSizeUSD": "5.5T",
     "constituentCount": 23,
     "topHoldings": [
       {
@@ -19,27 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.0231,
-  "change_pct": 0.14,
-  "insights": "Commentary could not be generated due to a persistent network error.",
+  "market_weight": 0.0749,
+  "change_pct": 0.27,
+  "insights": "The Energy sector delivered a muted performance today, edging up by 0.27% in a session marked by low-volatility consolidation. Technical metrics reinforce this neutral outlook: the Relative Strength Index (RSI) at 47.72 sits just shy of the 50-midline, signaling a lack of strong directional momentum, while a Money Flow Index (MFI) of 41.50 highlights subdued buying pressure and mild capital outflows despite the green finish. Meanwhile, a substantial On-Balance Volume (OBV) of 1.37 billion underlines a heavy, stable liquidity base. Overall, the sector appears to be treading water, with institutional investors maintaining a wait-and-see posture until a clearer macro or fundamental catalyst emerges.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780876800000,
-        51.3
-      ],
-      [
-        1780963200000,
-        46.76
-      ],
-      [
-        1781049600000,
-        51.03
-      ],
-      [
-        1781136000000,
-        45.83
-      ],
       [
         1781222400000,
         48.0
@@ -747,25 +731,25 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        46.81
+      ],
+      [
+        1796688000000,
+        47.72
+      ],
+      [
+        1796774400000,
+        null
       ]
     ],
     "mfi": [
-      [
-        1780876800000,
-        41.69
-      ],
-      [
-        1780963200000,
-        34.81
-      ],
-      [
-        1781049600000,
-        43.41
-      ],
-      [
-        1781136000000,
-        43.77
-      ],
       [
         1781222400000,
         44.82
@@ -1473,25 +1457,25 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        41.08
+      ],
+      [
+        1796688000000,
+        41.5
+      ],
+      [
+        1796774400000,
+        null
       ]
     ],
     "obv": [
-      [
-        1780876800000,
-        1152308371.0
-      ],
-      [
-        1780963200000,
-        1106390932.0
-      ],
-      [
-        1781049600000,
-        1142792887.0
-      ],
-      [
-        1781136000000,
-        1102549606.0
-      ],
       [
         1781222400000,
         1133318286.0
@@ -2199,6 +2183,22 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        1352107804.0
+      ],
+      [
+        1796688000000,
+        1371660104.0
+      ],
+      [
+        1796774400000,
+        null
       ]
     ]
   },
@@ -2252,7 +2252,7 @@
     -6.85,
     1.92,
     2.01,
-    null,
+    -0.4,
     null,
     null
   ]

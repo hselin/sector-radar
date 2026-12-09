@@ -19,27 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.2197,
-  "change_pct": -3.66,
-  "insights": "The Information Technology sector suffered a sharp retreat today, declining by -3.66% as intense selling pressure weighed on tech equities. Technical metrics confirm accelerating downside momentum, with the Relative Strength Index (RSI) dropping to 43.37\u2014signaling growing bearish sentiment, though it remains above the oversold threshold (<30), suggesting potential room for further downside. This negative price action is backed by strong volume indicators: a Money Flow Index (MFI) of 37.61 points to notable capital outflows from the sector, while an On-Balance Volume (OBV) of 321.08M confirms high-volume distribution, indicating solid institutional conviction behind today's drawdown rather than a low-volume anomaly.",
+  "market_weight": 0.2071,
+  "change_pct": 1.48,
+  "insights": "The Information Technology sector demonstrated solid short-term strength today with a 1.48% gain, attempting to regain momentum following recent selling pressure. However, underlying technicals suggest a degree of caution: both the Relative Strength Index (RSI) at 43.14 and the Money Flow Index (MFI) at 43.33 remain below the neutral 50 threshold, indicating that broader momentum and volume-weighted capital inflows have not yet fully aligned with today's price action. While a robust On-Balance Volume (OBV) of 316.9 million reflects a stable structural volume base, the sub-50 RSI and MFI readings point to today's movement as a technical relief rally rather than a confirmed bullish reversal, requiring sustained institutional buying pressure to validate further upside.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780876800000,
-        56.11
-      ],
-      [
-        1780963200000,
-        52.04
-      ],
-      [
-        1781049600000,
-        47.53
-      ],
-      [
-        1781136000000,
-        54.31
-      ],
       [
         1781222400000,
         55.79
@@ -747,25 +731,25 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        40.65
+      ],
+      [
+        1796688000000,
+        43.14
+      ],
+      [
+        1796774400000,
+        null
       ]
     ],
     "mfi": [
-      [
-        1780876800000,
-        59.61
-      ],
-      [
-        1780963200000,
-        55.51
-      ],
-      [
-        1781049600000,
-        48.23
-      ],
-      [
-        1781136000000,
-        49.95
-      ],
       [
         1781222400000,
         50.81
@@ -1473,25 +1457,25 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        37.84
+      ],
+      [
+        1796688000000,
+        43.33
+      ],
+      [
+        1796774400000,
+        null
       ]
     ],
     "obv": [
-      [
-        1780876800000,
-        482574650.0
-      ],
-      [
-        1780963200000,
-        452798685.0
-      ],
-      [
-        1781049600000,
-        433341306.0
-      ],
-      [
-        1781136000000,
-        451548994.0
-      ],
       [
         1781222400000,
         465979659.0
@@ -2199,6 +2183,22 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        308621339.0
+      ],
+      [
+        1796688000000,
+        316902439.0
+      ],
+      [
+        1796774400000,
+        null
       ]
     ]
   },
@@ -2252,7 +2252,7 @@
     -12.49,
     7.48,
     0.41,
-    null,
+    -0.78,
     null,
     null
   ]

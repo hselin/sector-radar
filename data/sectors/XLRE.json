@@ -1,8 +1,8 @@
 {
   "sector": "Real Estate",
   "profile": {
-    "description": "The Real Estate sector comprises Equity Real Estate Investment Trusts (REITs) as well as companies engaged in real estate management and development services.",
-    "marketSizeUSD": "1.3T",
+    "description": "The Real Estate sector encompasses Real Estate Investment Trusts (REITs) as well as companies engaged in real estate management, development, and services.",
+    "marketSizeUSD": "1.5T",
     "constituentCount": 31,
     "topHoldings": [
       {
@@ -19,27 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.0188,
-  "change_pct": 1.02,
-  "insights": "Commentary could not be generated due to a persistent network error.",
+  "market_weight": 0.0204,
+  "change_pct": -0.27,
+  "insights": "The Real Estate sector logged a minor pullback today, slipping -0.27% in what appears to be routine short-term consolidation rather than a structural reversal. Technical indicators point to underlying stability: the Relative Strength Index (RSI) at 55.11 maintains a constructive, neutral-to-bullish bias above the midpoint, while a Money Flow Index (MFI) of 50.02 reflects a balanced equilibrium between institutional buying and selling pressure. Furthermore, a solid On-Balance Volume (OBV) of 92,549,525 suggests that cumulative volume support remains intact. Overall, today\u2019s slight dip represents healthy price digestion supported by steady liquidity and neutral momentum.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780876800000,
-        50.36
-      ],
-      [
-        1780963200000,
-        58.86
-      ],
-      [
-        1781049600000,
-        59.02
-      ],
-      [
-        1781136000000,
-        58.16
-      ],
       [
         1781222400000,
         61.91
@@ -747,25 +731,25 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        56.63
+      ],
+      [
+        1796688000000,
+        55.11
+      ],
+      [
+        1796774400000,
+        null
       ]
     ],
     "mfi": [
-      [
-        1780876800000,
-        59.92
-      ],
-      [
-        1780963200000,
-        60.8
-      ],
-      [
-        1781049600000,
-        61.29
-      ],
-      [
-        1781136000000,
-        54.35
-      ],
       [
         1781222400000,
         54.55
@@ -1473,25 +1457,25 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        49.94
+      ],
+      [
+        1796688000000,
+        50.02
+      ],
+      [
+        1796774400000,
+        null
       ]
     ],
     "obv": [
-      [
-        1780876800000,
-        162853786.0
-      ],
-      [
-        1780963200000,
-        168223715.0
-      ],
-      [
-        1781049600000,
-        172779918.0
-      ],
-      [
-        1781136000000,
-        167337403.0
-      ],
       [
         1781222400000,
         171283739.0
@@ -2199,6 +2183,22 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        98858525.0
+      ],
+      [
+        1796688000000,
+        92549525.0
+      ],
+      [
+        1796774400000,
+        null
       ]
     ]
   },
@@ -2252,7 +2252,7 @@
     -4.3,
     3.96,
     0.5,
-    null,
+    -0.65,
     null,
     null
   ]

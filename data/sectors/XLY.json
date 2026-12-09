@@ -1,8 +1,8 @@
 {
   "sector": "Consumer Discretionary",
   "profile": {
-    "description": "The Consumer Discretionary sector encompasses businesses that supply non-essential goods and services\u2014such as automobiles, apparel, retail, and entertainment\u2014whose demand fluctuates with economic cycles and consumer spending power.",
-    "marketSizeUSD": "11.2T",
+    "description": "The Consumer Discretionary sector consists of businesses selling non-essential goods and services, including e-commerce, automobiles, apparel, and leisure items.",
+    "marketSizeUSD": "11.5T",
     "constituentCount": 53,
     "topHoldings": [
       {
@@ -19,27 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.1618,
-  "change_pct": -0.67,
-  "insights": "The Consumer Discretionary sector experienced a modest pullback today, closing down 0.67% amid broader market consolidation. While a Relative Strength Index (RSI) of 54.90 indicates that medium-term price momentum remains fundamentally intact and holding above neutral levels, volume-based metrics signal underlying technical weakness. The Money Flow Index (MFI) at 46.86 reflects mild net capital outflows, while the deeply negative On-Balance Volume (OBV) of -52.67M confirms sustained institutional distribution on down-days. Ultimately, today's loss highlights a sector contending with persistent supply pressure, suggesting that despite stable price action, persistent volume distribution may cap near-term upside potential.",
+  "market_weight": 0.1567,
+  "change_pct": -0.12,
+  "insights": "The Consumer Discretionary sector experienced a slight pullback today, edging down by 0.12% in a trading session characterized by low directional conviction. Technical momentum remains mostly neutral with a slight bearish tilt, as both the Relative Strength Index (RSI) at 47.47 and the Money Flow Index (MFI) at 47.23 hover just below the 50-midpoint, indicating balanced buying and selling pressure without reaching oversold conditions. However, the negative On-Balance Volume (OBV) of -69.46 million highlights persistent underlying capital outflows and sustained distribution over recent sessions. Overall, these indicators suggest the sector is currently consolidating under a mild downward bias, as market participants await stronger economic catalysts before committing fresh capital to consumer-facing equities.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1780876800000,
-        41.91
-      ],
-      [
-        1780963200000,
-        43.81
-      ],
-      [
-        1781049600000,
-        37.3
-      ],
-      [
-        1781136000000,
-        47.26
-      ],
       [
         1781222400000,
         48.21
@@ -747,25 +731,25 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        47.82
+      ],
+      [
+        1796688000000,
+        47.47
+      ],
+      [
+        1796774400000,
+        null
       ]
     ],
     "mfi": [
-      [
-        1780876800000,
-        50.18
-      ],
-      [
-        1780963200000,
-        57.81
-      ],
-      [
-        1781049600000,
-        49.55
-      ],
-      [
-        1781136000000,
-        50.2
-      ],
       [
         1781222400000,
         51.25
@@ -1473,25 +1457,25 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        46.7
+      ],
+      [
+        1796688000000,
+        47.23
+      ],
+      [
+        1796774400000,
+        null
       ]
     ],
     "obv": [
-      [
-        1780876800000,
-        -17090858.0
-      ],
-      [
-        1780963200000,
-        -9015544.0
-      ],
-      [
-        1781049600000,
-        -16527150.0
-      ],
-      [
-        1781136000000,
-        -8205263.0
-      ],
       [
         1781222400000,
         -564673.0
@@ -2199,6 +2183,22 @@
       [
         1796428800000,
         null
+      ],
+      [
+        1796515200000,
+        null
+      ],
+      [
+        1796601600000,
+        -61890718.0
+      ],
+      [
+        1796688000000,
+        -69461118.0
+      ],
+      [
+        1796774400000,
+        null
       ]
     ]
   },
@@ -2252,7 +2252,7 @@
     -6.27,
     6.68,
     -0.02,
-    null,
+    -2.3,
     null,
     null
   ]
