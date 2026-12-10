@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T05:29:56.187054Z",
+  "lastUpdated": "2026-12-10T09:22:38.516697Z",
   "overallMarket": {
     "profile": {
       "description": "The S&P 500 is a market-capitalization-weighted index tracking the performance of 500 of the largest publicly traded companies in the United States.",
@@ -20,14 +20,10 @@
         }
       ]
     },
-    "commentary": "The equity market posted a modest daily gain of 0.45%, reflecting a quiet, range-bound session defined by equilibrium between buyers and sellers. Technical indicators confirm a neutral momentum profile, with the Relative Strength Index (RSI) sitting at 51.40\u2014just above the midpoint, signaling a slight bullish bias without entering overbought territory. This balanced posture is corroborated by the Money Flow Index (MFI) at 48.51, which suggests near-equal buying and selling pressure based on volume-weighted price action. Meanwhile, an On-Balance Volume (OBV) of 477,966,551 demonstrates healthy underlying liquidity supporting current valuation levels. Overall, these figures point to a market in a healthy consolidation phase, where institutional sentiment remains cautious and participants await clearer fundamental catalysts to establish the next decisive trend.",
-    "change_pct": 0.45,
+    "commentary": "The stock market delivered a virtually flat session today, edging up by just 0.05% in a clear display of market consolidation and investor indecision. Technical metrics strongly reinforce this neutral backdrop: the Relative Strength Index (RSI) at 51.63 and the Money Flow Index (MFI) at 48.99 are both hovering almost precisely at their 50-midpoints, indicating an equilibrium between buying and selling pressure with no discernible directional momentum. Furthermore, a substantial On-Balance Volume (OBV) of 524,314,551 confirms healthy underlying liquidity, but without a significant trend bias, it suggests institutional investors are maintaining current positions rather than aggressively accumulating or distributing shares. Overall, these figures point to a cautious, \"wait-and-see\" sentiment, with the market awaiting a strong fundamental catalyst to break out of its current sideways pattern.",
+    "change_pct": 0.05,
     "technicalIndicators": {
       "rsi": [
-        [
-          1781222400000,
-          52.94
-        ],
         [
           1781308800000,
           null
@@ -746,14 +742,14 @@
         ],
         [
           1796774400000,
+          51.63
+        ],
+        [
+          1796860800000,
           null
         ]
       ],
       "mfi": [
-        [
-          1781222400000,
-          51.54
-        ],
         [
           1781308800000,
           null
@@ -1472,14 +1468,14 @@
         ],
         [
           1796774400000,
+          48.99
+        ],
+        [
+          1796860800000,
           null
         ]
       ],
       "obv": [
-        [
-          1781222400000,
-          1200375596.0
-        ],
         [
           1781308800000,
           null
@@ -2198,6 +2194,10 @@
         ],
         [
           1796774400000,
+          524314551.0
+        ],
+        [
+          1796860800000,
           null
         ]
       ]
@@ -2252,7 +2252,7 @@
       -8.56,
       5.58,
       -0.03,
-      -0.51,
+      -0.46,
       null,
       null
     ]

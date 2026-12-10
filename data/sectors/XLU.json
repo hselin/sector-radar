@@ -19,15 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.0163,
-  "change_pct": -1.0,
-  "insights": "The Utilities sector experienced a moderate pullback today, declining -1.00%, though technical indicators suggest this movement reflects a routine consolidation rather than a broader trend reversal. An RSI of 52.22 keeps the sector comfortably in neutral territory, indicating that underlying price momentum remains balanced despite the day's loss. Meanwhile, the Money Flow Index (MFI) at 46.35 aligns with the price decline, signaling mild capital outflows without entering oversold territory, while a solid On-Balance Volume (OBV) of 475.23 million demonstrates that broader volume support remains intact. Overall, today's dip represents a short-term pause as institutional capital digests recent price levels within a structurally sound range.",
+  "market_weight": 0.017,
+  "change_pct": 0.0,
+  "insights": "The Utilities sector recorded a flat performance today, closing unchanged at 0.00% as the market took a breather amidst broader asset rebalancing. Technical indicators strongly reflect this sideways price action: an RSI of 52.22 sits squarely in neutral territory, signaling balanced price momentum, while a Money Flow Index (MFI) of 45.90 points to a near-equilibrium between buying and selling pressure. Furthermore, an On-Balance Volume (OBV) holding steady at 496.5 million reinforces that institutional investors are maintaining their positions without notable accumulation or distribution. Overall, the sector is in a healthy, neutral consolidation phase as market participants await the next macroeconomic or interest rate catalyst.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1781222400000,
-        49.86
-      ],
       [
         1781308800000,
         null
@@ -746,14 +742,14 @@
       ],
       [
         1796774400000,
+        52.22
+      ],
+      [
+        1796860800000,
         null
       ]
     ],
     "mfi": [
-      [
-        1781222400000,
-        55.41
-      ],
       [
         1781308800000,
         null
@@ -1472,14 +1468,14 @@
       ],
       [
         1796774400000,
+        45.9
+      ],
+      [
+        1796860800000,
         null
       ]
     ],
     "obv": [
-      [
-        1781222400000,
-        458672293.0
-      ],
       [
         1781308800000,
         null
@@ -2198,6 +2194,10 @@
       ],
       [
         1796774400000,
+        496498066.0
+      ],
+      [
+        1796860800000,
         null
       ]
     ]

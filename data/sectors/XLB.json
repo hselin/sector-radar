@@ -1,8 +1,8 @@
 {
   "sector": "Materials",
   "profile": {
-    "description": "The Materials sector encompasses companies involved in the discovery, development, and processing of raw materials including chemicals, metals, mining, construction materials, and packaging products.",
-    "marketSizeUSD": "5.5T",
+    "description": "The Materials sector encompasses companies involved in the discovery, development, and processing of raw materials, including chemicals, construction materials, metals, mining, and packaging products.",
+    "marketSizeUSD": "2.5T",
     "constituentCount": 28,
     "topHoldings": [
       {
@@ -14,20 +14,16 @@
         "symbol": "SHW"
       },
       {
-        "name": "Ecolab Inc.",
-        "symbol": "ECL"
+        "name": "Freeport-McMoRan Inc.",
+        "symbol": "FCX"
       }
     ]
   },
-  "market_weight": 0.0749,
-  "change_pct": -1.14,
-  "insights": "The Materials sector experienced a moderate pullback today, declining -1.14% as short-term profit-taking outweighed buying interest. Technical indicators reflect a mildly bearish pivot within a broader neutral range; both the Relative Strength Index (RSI) at 47.91 and the Money Flow Index (MFI) at 45.93 sit just below the neutral 50-mark, signaling a minor loss of price momentum and controlled capital outflows rather than aggressive selling. Meanwhile, an On-Balance Volume (OBV) of 46.23 million indicates steady underlying volume accumulation, suggesting that today's contraction represents a routine consolidation rather than a fundamental breakdown in institutional support.",
+  "market_weight": 0.0355,
+  "change_pct": 1.27,
+  "insights": "The Materials sector delivered a solid performance today, gaining **1.27%** on the back of healthy, non-overextended market participation. Technical indicators reflect a balanced and sustainable move: the Relative Strength Index (RSI) at **51.96** and the Money Flow Index (MFI) at **52.52** both sit just above their neutral midpoints, signaling positive momentum and steady capital inflows without entering overbought territory. Furthermore, a robust On-Balance Volume (OBV) of **58,635,955** confirms that today's upward price action is well-supported by underlying volume accumulation, giving the sector ample runway for continued upside potential.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1781222400000,
-        57.26
-      ],
       [
         1781308800000,
         null
@@ -746,14 +742,14 @@
       ],
       [
         1796774400000,
+        51.96
+      ],
+      [
+        1796860800000,
         null
       ]
     ],
     "mfi": [
-      [
-        1781222400000,
-        61.96
-      ],
       [
         1781308800000,
         null
@@ -1472,14 +1468,14 @@
       ],
       [
         1796774400000,
+        52.52
+      ],
+      [
+        1796860800000,
         null
       ]
     ],
     "obv": [
-      [
-        1781222400000,
-        85075348.0
-      ],
       [
         1781308800000,
         null
@@ -2198,6 +2194,10 @@
       ],
       [
         1796774400000,
+        58635955.0
+      ],
+      [
+        1796860800000,
         null
       ]
     ]
@@ -2252,7 +2252,7 @@
     -7.45,
     7.88,
     0.84,
-    -2.78,
+    -1.54,
     null,
     null
   ]
