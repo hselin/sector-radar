@@ -20,14 +20,10 @@
     ]
   },
   "market_weight": 0.1634,
-  "change_pct": -0.41,
-  "insights": "The Consumer Discretionary sector posted a modest decline of -0.41% today, continuing to trade in a weak, neutral-to-bearish consolidation range. Technical momentum remains soft: an RSI of 46.21 indicates a slight downward bias without reaching oversold conditions, while a Money Flow Index (MFI) of 40.80 reflects modest capital outflows and a lack of aggressive dip-buying. Compounding this, the deeply negative On-Balance Volume (OBV) of -77.16 million points to a broader, ongoing trend of volume distribution, suggesting that institutional investors remain cautious. Overall, the daily pullback aligns with these underlying indicators, signaling persistent micro-headwinds and a lack of near-term upside catalysts for the sector.",
+  "change_pct": -2.01,
+  "insights": "The Consumer Discretionary sector faced notable selling pressure today, declining **-2.01%** as cyclical equities experienced broad-based risk-off sentiment. Technical metrics confirm a strong bearish bias, with the Relative Strength Index (RSI) at **40.55** signaling accelerating downward momentum, though it has not yet reached fully oversold territory (<30). This price weakness is reinforced by volume dynamics: a Money Flow Index (MFI) of **41.97** indicates ongoing capital outflows, while a heavily negative On-Balance Volume (OBV) of **-85,765,418** confirms that high-volume distribution is driving the sell-off. Together, these indicators suggest that selling pressure remains dominant, with volume dynamics firmly supporting the current downside trajectory.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -746,14 +742,14 @@
       ],
       [
         1796860800000,
+        40.55
+      ],
+      [
+        1796947200000,
         null
       ]
     ],
     "mfi": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -1472,14 +1468,14 @@
       ],
       [
         1796860800000,
+        41.97
+      ],
+      [
+        1796947200000,
         null
       ]
     ],
     "obv": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -2198,6 +2194,10 @@
       ],
       [
         1796860800000,
+        -85765418.0
+      ],
+      [
+        1796947200000,
         null
       ]
     ]
@@ -2252,7 +2252,7 @@
     -6.27,
     6.68,
     -0.02,
-    -2.7,
+    -4.66,
     null,
     null
   ]

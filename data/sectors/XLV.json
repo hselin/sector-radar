@@ -20,14 +20,10 @@
     ]
   },
   "market_weight": 0.0923,
-  "change_pct": -0.7,
-  "insights": "The Health Care sector experienced a minor pullback today, declining by -0.70% amidst a broader market pause. Technical indicators paint a picture of neutral momentum coupled with light selling pressure; an RSI of 51.94 places the sector firmly in middle-ground territory, suggesting price action remains balanced despite today's decline. However, a Money Flow Index (MFI) of 44.45 combined with a negative On-Balance Volume (OBV) of -144.5 million highlights underlying capital outflows and persistent distribution. Overall, while the sector is not currently oversold, these indicators suggest near-term consolidation with a slight bearish tilt as institutional buyers temporarily take a back seat.",
+  "change_pct": -2.27,
+  "insights": "The Health Care sector experienced a sharp pullback today, declining by 2.27% as selling pressure intensified across the market. Technical indicators reflect a clear shift toward bearish sentiment: both the Relative Strength Index (RSI) at 44.00 and the Money Flow Index (MFI) at 46.94 have slipped below the neutral 50-mark, signaling weakening price momentum and moderate capital outflows, though not yet reaching oversold conditions. Crucially, the deeply negative On-Balance Volume (OBV) of -154.03 million confirms that volume is heavily backing the downtrend, pointing to sustained institutional distribution. Overall, the sector remains under pressure with technical room for further downside before reaching meaningful oversold support.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -746,14 +742,14 @@
       ],
       [
         1796860800000,
+        44.0
+      ],
+      [
+        1796947200000,
         null
       ]
     ],
     "mfi": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -1472,14 +1468,14 @@
       ],
       [
         1796860800000,
+        46.94
+      ],
+      [
+        1796947200000,
         null
       ]
     ],
     "obv": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -2198,6 +2194,10 @@
       ],
       [
         1796860800000,
+        -154029845.0
+      ],
+      [
+        1796947200000,
         null
       ]
     ]
@@ -2252,7 +2252,7 @@
     -6.15,
     3.93,
     0.64,
-    -0.85,
+    -3.1,
     null,
     null
   ]

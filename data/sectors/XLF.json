@@ -20,14 +20,10 @@
     ]
   },
   "market_weight": 0.1449,
-  "change_pct": -0.3,
-  "insights": "The Financials sector experienced a minor pullback today, declining by 0.30% in a move that aligns with broader range-bound technicals. Momentum indicators reflect this soft price action, as both the Relative Strength Index (RSI) at 46.72 and the Money Flow Index (MFI) at 44.91 sit just below the neutral 50 mark, signaling modest selling pressure and slight capital outflows without pushing the sector into oversold territory. Meanwhile, a strong On-Balance Volume (OBV) baseline of 98.8 million highlights steady underlying liquidity, suggesting that today\u2019s modest dip represents routine profit-taking or healthy consolidation rather than structural distribution by institutional investors.",
+  "change_pct": -2.72,
+  "insights": "The Financials sector experienced a sharp pullback today, declining by 2.72% as broader market headwinds triggered institutional distribution. Technical indicators reflect growing bearish momentum, led by a Relative Strength Index (RSI) of 37.49, which points to accelerating downward pressure as the sector approaches oversold territory without yet signaling a definitive bottom. The Money Flow Index (MFI) at 45.49 corroborates this narrative, indicating a moderate net outflow of capital and steady liquidity withdrawal rather than capitulation. Additionally, an On-Balance Volume (OBV) of 47.8 million validates that today's price decline was backed by substantial volume, confirming the strength of the current downtrend while leaving the sector vulnerable to further near-term weakness until key support levels are tested.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -746,14 +742,14 @@
       ],
       [
         1796860800000,
+        37.49
+      ],
+      [
+        1796947200000,
         null
       ]
     ],
     "mfi": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -1472,14 +1468,14 @@
       ],
       [
         1796860800000,
+        45.49
+      ],
+      [
+        1796947200000,
         null
       ]
     ],
     "obv": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -2198,6 +2194,10 @@
       ],
       [
         1796860800000,
+        47799545.0
+      ],
+      [
+        1796947200000,
         null
       ]
     ]
@@ -2252,7 +2252,7 @@
     -7.0,
     4.75,
     -1.24,
-    -0.44,
+    -3.15,
     null,
     null
   ]

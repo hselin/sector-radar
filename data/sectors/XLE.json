@@ -20,14 +20,10 @@
     ]
   },
   "market_weight": 0.0781,
-  "change_pct": 0.26,
-  "insights": "The Energy sector edged up by a modest 0.26% today, reflecting a state of low-volatility consolidation across the board. Technical indicators reinforce this neutral posture: the Relative Strength Index (RSI) at 48.61 and Money Flow Index (MFI) at 51.49 both hover near their 50-midlines, signaling balanced momentum and an equilibrium between buying and selling pressure. Furthermore, a stable On-Balance Volume (OBV) of roughly 1.4 billion demonstrates steady underlying volume support without indicating aggressive accumulation or distribution. Overall, the sector is currently ranging in a neutral holding pattern, awaiting a clearer macro or commodity-driven catalyst to establish a definitive directional trend.",
+  "change_pct": -1.64,
+  "insights": "The Energy sector experienced a moderate pullback today, declining 1.64% as short-term selling pressure took hold. From a technical standpoint, the Relative Strength Index (RSI) at 43.46 signals weakening price momentum and a slight bearish tilt, though it remains well above oversold territory. However, the Money Flow Index (MFI) holding practically neutral at 51.42 alongside a solid On-Balance Volume (OBV) of 1.36 billion indicates that underlying buying power and capital flows remain relatively stable despite the decline. Overall, the combination of softening price action and steady volume suggests today's drop is a routine consolidation rather than a broader institutional exit from the sector.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -746,14 +742,14 @@
       ],
       [
         1796860800000,
+        43.46
+      ],
+      [
+        1796947200000,
         null
       ]
     ],
     "mfi": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -1472,14 +1468,14 @@
       ],
       [
         1796860800000,
+        51.42
+      ],
+      [
+        1796947200000,
         null
       ]
     ],
     "obv": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -2198,6 +2194,10 @@
       ],
       [
         1796860800000,
+        1364426804.0
+      ],
+      [
+        1796947200000,
         null
       ]
     ]
@@ -2252,7 +2252,7 @@
     -6.85,
     1.92,
     2.01,
-    -0.14,
+    -1.78,
     null,
     null
   ]

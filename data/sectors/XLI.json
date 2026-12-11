@@ -20,14 +20,10 @@
     ]
   },
   "market_weight": 0.0739,
-  "change_pct": 1.09,
-  "insights": "The Industrials sector posted a solid gain of 1.09% today, backed by balanced technical indicators that signal healthy, sustainable momentum. With the Relative Strength Index (RSI) at 52.65 and the Money Flow Index (MFI) at 54.33, both metrics sit comfortably in neutral-to-slightly-bullish territory, indicating steady capital inflows and buying pressure without reaching overbought conditions. Furthermore, an On-Balance Volume (OBV) of 154.77 million confirms that today's price appreciation is well-supported by underlying volume, suggesting strong market participation and room for further upside in the near term.",
+  "change_pct": -3.63,
+  "insights": "The Industrials sector faced significant downside pressure today, sliding -3.63% in a sharp single-session pullback. Technically, the Relative Strength Index (RSI) at 42.61 reflects growing bearish momentum, though it remains comfortably above oversold territory (<30), leaving room for further near-term consolidation. Conversely, the Money Flow Index (MFI) sits at a neutral 53.39, revealing that despite the steep price drop, volume-weighted capital flows remain balanced rather than panic-driven. Combined with a substantial On-Balance Volume (OBV) of approximately 140.78 million, these metrics suggest today's sharp move was driven primarily by short-term tactical selling rather than a broader breakdown in long-term institutional accumulation.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -746,14 +742,14 @@
       ],
       [
         1796860800000,
+        42.61
+      ],
+      [
+        1796947200000,
         null
       ]
     ],
     "mfi": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -1472,14 +1468,14 @@
       ],
       [
         1796860800000,
+        53.39
+      ],
+      [
+        1796947200000,
         null
       ]
     ],
     "obv": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -2198,6 +2194,10 @@
       ],
       [
         1796860800000,
+        140781925.0
+      ],
+      [
+        1796947200000,
         null
       ]
     ]
@@ -2252,7 +2252,7 @@
     -7.35,
     5.88,
     3.07,
-    -1.21,
+    -4.8,
     null,
     null
   ]

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T09:22:38.516697Z",
+  "lastUpdated": "2026-12-11T10:55:44.353866Z",
   "overallMarket": {
     "profile": {
       "description": "The S&P 500 is a market-capitalization-weighted index tracking the performance of 500 of the largest publicly traded companies in the United States.",
@@ -20,14 +20,10 @@
         }
       ]
     },
-    "commentary": "The stock market delivered a virtually flat session today, edging up by just 0.05% in a clear display of market consolidation and investor indecision. Technical metrics strongly reinforce this neutral backdrop: the Relative Strength Index (RSI) at 51.63 and the Money Flow Index (MFI) at 48.99 are both hovering almost precisely at their 50-midpoints, indicating an equilibrium between buying and selling pressure with no discernible directional momentum. Furthermore, a substantial On-Balance Volume (OBV) of 524,314,551 confirms healthy underlying liquidity, but without a significant trend bias, it suggests institutional investors are maintaining current positions rather than aggressively accumulating or distributing shares. Overall, these figures point to a cautious, \"wait-and-see\" sentiment, with the market awaiting a strong fundamental catalyst to break out of its current sideways pattern.",
-    "change_pct": 0.05,
+    "commentary": "The stock market experienced a sharp pullback today, dropping 2.93% amid a broad shift toward risk-off sentiment. Technical indicators reflect this growing downside momentum, with the Relative Strength Index (RSI) at 40.13 steadily approaching oversold territory, signaling a notable fading of buying power. Concurrently, the Money Flow Index (MFI) at 44.08 points to consistent capital outflows, though it remains above extreme panic levels to suggest managed distribution rather than outright capitulation. Anchoring this price action, an On-Balance Volume (OBV) of approximately 454.7 million confirms substantial volume backing today's decline. Collectively, these metrics indicate dominant short-term bearish sentiment and deteriorating momentum, though as momentum indicators trend closer to oversold thresholds, the market may soon look for a temporary stabilization zone.",
+    "change_pct": -2.93,
     "technicalIndicators": {
       "rsi": [
-        [
-          1781308800000,
-          null
-        ],
         [
           1781395200000,
           null
@@ -746,14 +742,14 @@
         ],
         [
           1796860800000,
+          40.13
+        ],
+        [
+          1796947200000,
           null
         ]
       ],
       "mfi": [
-        [
-          1781308800000,
-          null
-        ],
         [
           1781395200000,
           null
@@ -1472,14 +1468,14 @@
         ],
         [
           1796860800000,
+          44.08
+        ],
+        [
+          1796947200000,
           null
         ]
       ],
       "obv": [
-        [
-          1781308800000,
-          null
-        ],
         [
           1781395200000,
           null
@@ -2198,6 +2194,10 @@
         ],
         [
           1796860800000,
+          454745551.0
+        ],
+        [
+          1796947200000,
           null
         ]
       ]
@@ -2252,7 +2252,7 @@
       -8.56,
       5.58,
       -0.03,
-      -0.46,
+      -3.38,
       null,
       null
     ]

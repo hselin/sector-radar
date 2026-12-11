@@ -20,14 +20,10 @@
     ]
   },
   "market_weight": 0.2159,
-  "change_pct": 0.83,
-  "insights": "The Information Technology sector posted a modest gain of 0.83% today, though underlying technicals point to a consolidation phase rather than an aggressive bullish breakout. Both the Relative Strength Index (RSI at 44.57) and the Money Flow Index (MFI at 42.76) remain below the neutral 50-level, signaling that while today's session brought short-term relief, broader momentum and capital inflows are still recovering from recent sell-side pressure. However, a substantial On-Balance Volume (OBV) reading of 329,077,439 underscores a resilient long-term volume base, suggesting institutional support remains intact as the sector works to establish a clearer upward trajectory.",
+  "change_pct": -4.15,
+  "insights": "The Information Technology sector experienced a sharp pullback today, declining by 4.15% in a broad, volume-backed sell-off. Momentum indicators reflect intensifying downward pressure, with the Relative Strength Index (RSI) sinking to 39.22\u2014firmly in bearish territory and approaching oversold conditions without yet triggering a technical reversal signal. This negative price action is validated by the Money Flow Index (MFI) at 43.62, which signals persistent capital outflows and institutional distribution, while an On-Balance Volume (OBV) of 311.45 million confirms strong high-volume participation behind the decline. Overall, the technical setup suggests that while the sector is edging closer to short-term oversold levels, strong selling conviction currently maintains the downside momentum.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -746,14 +742,14 @@
       ],
       [
         1796860800000,
+        39.22
+      ],
+      [
+        1796947200000,
         null
       ]
     ],
     "mfi": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -1472,14 +1468,14 @@
       ],
       [
         1796860800000,
+        43.62
+      ],
+      [
+        1796947200000,
         null
       ]
     ],
     "obv": [
-      [
-        1781308800000,
-        null
-      ],
       [
         1781395200000,
         null
@@ -2198,6 +2194,10 @@
       ],
       [
         1796860800000,
+        311451739.0
+      ],
+      [
+        1796947200000,
         null
       ]
     ]
@@ -2252,7 +2252,7 @@
     -12.49,
     7.48,
     0.41,
-    0.04,
+    -4.11,
     null,
     null
   ]
