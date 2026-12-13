@@ -1,17 +1,17 @@
 {
   "sector": "Information Technology",
   "profile": {
-    "description": "The Information Technology sector comprises companies that develop software, manufacture hardware and semiconductors, and provide IT services.",
-    "marketSizeUSD": "15.2T",
-    "constituentCount": 67,
+    "description": "The Information Technology sector encompasses companies involved in software development, hardware manufacturing, semiconductor production, and IT services.",
+    "marketSizeUSD": "15.5T",
+    "constituentCount": 65,
     "topHoldings": [
-      {
-        "name": "Microsoft Corporation",
-        "symbol": "MSFT"
-      },
       {
         "name": "Apple Inc.",
         "symbol": "AAPL"
+      },
+      {
+        "name": "Microsoft Corporation",
+        "symbol": "MSFT"
       },
       {
         "name": "NVIDIA Corporation",
@@ -19,15 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.2159,
-  "change_pct": -4.15,
-  "insights": "The Information Technology sector experienced a sharp pullback today, declining by 4.15% in a broad, volume-backed sell-off. Momentum indicators reflect intensifying downward pressure, with the Relative Strength Index (RSI) sinking to 39.22\u2014firmly in bearish territory and approaching oversold conditions without yet triggering a technical reversal signal. This negative price action is validated by the Money Flow Index (MFI) at 43.62, which signals persistent capital outflows and institutional distribution, while an On-Balance Volume (OBV) of 311.45 million confirms strong high-volume participation behind the decline. Overall, the technical setup suggests that while the sector is edging closer to short-term oversold levels, strong selling conviction currently maintains the downside momentum.",
+  "market_weight": 0.2211,
+  "change_pct": 1.21,
+  "insights": "The Information Technology sector posted a solid gain of 1.21% today, though underlying technical indicators suggest a market in consolidation rather than a decisive bullish reversal. An RSI of 41.34 indicates that today\u2019s uptick serves primarily as a relief bounce following recent sub-50 momentum pressure. Complementing this, an MFI of 48.73 reflects largely neutral capital flows, demonstrating that institutional investors are taking a balanced approach rather than aggressively accumulating shares. Meanwhile, a robust cumulative OBV of 324.56 million underlines strong structural liquidity supporting current price levels. Overall, while today's gain provides short-term respite, the sector remains in a neutral-to-cautious posture awaiting stronger, volume-backed catalysts to drive a sustained upward trend.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1781395200000,
-        null
-      ],
       [
         1781481600000,
         61.69
@@ -746,14 +742,14 @@
       ],
       [
         1796947200000,
+        41.34
+      ],
+      [
+        1797033600000,
         null
       ]
     ],
     "mfi": [
-      [
-        1781395200000,
-        null
-      ],
       [
         1781481600000,
         51.04
@@ -1472,14 +1468,14 @@
       ],
       [
         1796947200000,
+        48.73
+      ],
+      [
+        1797033600000,
         null
       ]
     ],
     "obv": [
-      [
-        1781395200000,
-        null
-      ],
       [
         1781481600000,
         479021573.0
@@ -2198,6 +2194,10 @@
       ],
       [
         1796947200000,
+        324564239.0
+      ],
+      [
+        1797033600000,
         null
       ]
     ]
@@ -2252,7 +2252,7 @@
     -12.49,
     7.48,
     0.41,
-    -4.11,
+    -2.95,
     null,
     null
   ]

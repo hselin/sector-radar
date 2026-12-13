@@ -1,8 +1,8 @@
 {
   "sector": "Financials",
   "profile": {
-    "description": "The Financials sector encompasses companies involved in banking, investment management, insurance, mortgage finance, and transaction processing services.",
-    "marketSizeUSD": "10.2T",
+    "description": "The Financials sector encompasses companies involved in banking, investment management, insurance, consumer finance, and payment processing services.",
+    "marketSizeUSD": "8.5T",
     "constituentCount": 72,
     "topHoldings": [
       {
@@ -19,15 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.1449,
-  "change_pct": -2.72,
-  "insights": "The Financials sector experienced a sharp pullback today, declining by 2.72% as broader market headwinds triggered institutional distribution. Technical indicators reflect growing bearish momentum, led by a Relative Strength Index (RSI) of 37.49, which points to accelerating downward pressure as the sector approaches oversold territory without yet signaling a definitive bottom. The Money Flow Index (MFI) at 45.49 corroborates this narrative, indicating a moderate net outflow of capital and steady liquidity withdrawal rather than capitulation. Additionally, an On-Balance Volume (OBV) of 47.8 million validates that today's price decline was backed by substantial volume, confirming the strength of the current downtrend while leaving the sector vulnerable to further near-term weakness until key support levels are tested.",
+  "market_weight": 0.1213,
+  "change_pct": -0.66,
+  "insights": "The Financials sector experienced a moderate pullback today, closing down 0.66% as short-term bearish momentum weighed on the market. From a technical perspective, the Relative Strength Index (RSI) at 35.71 indicates intensified selling pressure that is steering the sector near oversold territory, reflecting recent price weakness. However, the Money Flow Index (MFI) holding at a neutral 49.14, alongside a solid On-Balance Volume (OBV) of over 6.81 million, suggests that volume-backed buying and selling remain relatively balanced despite the price drop. Overall, the divergence between a low RSI and steady money flow indicates that today\u2019s decline represents a controlled consolidation rather than a panic-driven institutional sell-off, with the sector approaching key technical support levels where a bounce may materialize.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1781395200000,
-        null
-      ],
       [
         1781481600000,
         66.42
@@ -746,14 +742,14 @@
       ],
       [
         1796947200000,
+        35.71
+      ],
+      [
+        1797033600000,
         null
       ]
     ],
     "mfi": [
-      [
-        1781395200000,
-        null
-      ],
       [
         1781481600000,
         59.99
@@ -1472,14 +1468,14 @@
       ],
       [
         1796947200000,
+        49.14
+      ],
+      [
+        1797033600000,
         null
       ]
     ],
     "obv": [
-      [
-        1781395200000,
-        null
-      ],
       [
         1781481600000,
         352245984.0
@@ -2198,6 +2194,10 @@
       ],
       [
         1796947200000,
+        6813245.0
+      ],
+      [
+        1797033600000,
         null
       ]
     ]
@@ -2252,7 +2252,7 @@
     -7.0,
     4.75,
     -1.24,
-    -3.15,
+    -3.79,
     null,
     null
   ]

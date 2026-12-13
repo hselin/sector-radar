@@ -1,8 +1,8 @@
 {
   "sector": "Utilities",
   "profile": {
-    "description": "The Utilities sector comprises companies that provide electric, gas, and water services, as well as independent power producers and renewable energy operations.",
-    "marketSizeUSD": "1.2T",
+    "description": "The Utilities sector encompasses companies providing essential public services, including electric power, natural gas, water, and renewable energy distribution.",
+    "marketSizeUSD": "1.3T",
     "constituentCount": 31,
     "topHoldings": [
       {
@@ -19,15 +19,11 @@
       }
     ]
   },
-  "market_weight": 0.017,
-  "change_pct": -1.92,
-  "insights": "The Utilities sector experienced notable weakness today, declining by 1.92% as shifting market dynamics pressured defensive assets. Technical indicators reflect deteriorating short-term sentiment without yet entering extreme territory: an RSI of 42.38 highlights fading momentum with additional room to drop before reaching oversold levels, while an MFI of 47.33 indicates moderate, orderly capital outflows rather than panic selling. Furthermore, an On-Balance Volume (OBV) of approximately 450.65 million demonstrates a solid underlying volume baseline, suggesting that while long-term structural distribution remains muted, the sector faces near-term headwind and potential consolidation until buying support reemerges.",
+  "market_weight": 0.0185,
+  "change_pct": -2.5,
+  "insights": "The Utilities sector experienced a sharp drawdown today, falling -2.50% as defensive plays faced elevated selling pressure. Technical indicators highlight a surge in short-term downside momentum, with the Relative Strength Index (RSI) sinking to 33.68\u2014approaching oversold territory\u2014which underscores the intensity of today's drop. However, the Money Flow Index (MFI) remains relatively neutral at 47.86, and cumulative On-Balance Volume (OBV) holds at a solid 423.3 million shares, suggesting that while price action was weak, overall capital flows have not devolved into a systemic liquidation. Overall, the sector appears to be undergoing an aggressive technical reset rather than a structural exit, with room for stabilization as the RSI nears potential support at the 30 level.",
   "technicalIndicators": {
     "rsi": [
-      [
-        1781395200000,
-        null
-      ],
       [
         1781481600000,
         51.84
@@ -746,14 +742,14 @@
       ],
       [
         1796947200000,
+        33.68
+      ],
+      [
+        1797033600000,
         null
       ]
     ],
     "mfi": [
-      [
-        1781395200000,
-        null
-      ],
       [
         1781481600000,
         56.34
@@ -1472,14 +1468,14 @@
       ],
       [
         1796947200000,
+        47.86
+      ],
+      [
+        1797033600000,
         null
       ]
     ],
     "obv": [
-      [
-        1781395200000,
-        null
-      ],
       [
         1781481600000,
         477068690.0
@@ -2198,6 +2194,10 @@
       ],
       [
         1796947200000,
+        423310366.0
+      ],
+      [
+        1797033600000,
         null
       ]
     ]
@@ -2252,7 +2252,7 @@
     -3.07,
     2.44,
     1.55,
-    -3.45,
+    -5.85,
     null,
     null
   ]

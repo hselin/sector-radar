@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-11T10:55:44.353866Z",
+  "lastUpdated": "2026-12-13T09:02:31.473714Z",
   "overallMarket": {
     "profile": {
-      "description": "The S&P 500 is a market-capitalization-weighted index tracking the performance of 500 of the largest publicly traded companies in the United States.",
-      "marketSizeUSD": "46.0T",
+      "description": "The S&P 500 Index is a benchmark stock market index tracking the performance of 500 of the largest publicly traded companies in the United States.",
+      "marketSizeUSD": "48.0T",
       "constituentCount": 503,
       "topHoldings": [
         {
@@ -20,18 +20,10 @@
         }
       ]
     },
-    "commentary": "The stock market experienced a sharp pullback today, dropping 2.93% amid a broad shift toward risk-off sentiment. Technical indicators reflect this growing downside momentum, with the Relative Strength Index (RSI) at 40.13 steadily approaching oversold territory, signaling a notable fading of buying power. Concurrently, the Money Flow Index (MFI) at 44.08 points to consistent capital outflows, though it remains above extreme panic levels to suggest managed distribution rather than outright capitulation. Anchoring this price action, an On-Balance Volume (OBV) of approximately 454.7 million confirms substantial volume backing today's decline. Collectively, these metrics indicate dominant short-term bearish sentiment and deteriorating momentum, though as momentum indicators trend closer to oversold thresholds, the market may soon look for a temporary stabilization zone.",
-    "change_pct": -2.93,
+    "commentary": "The broad market posted a modest gain of 0.25% today, reflecting a tentative stabilization amid cautious investor sentiment. Despite the positive tick in price action, key momentum indicators signal underlying weakness: the Relative Strength Index (RSI) at 41.32 and the Money Flow Index (MFI) at 40.54 both hover in lower-neutral territory, pointing to sluggish buying conviction and subdued capital inflows. However, a robust On-Balance Volume (OBV) of 515,850,451 suggests that cumulative volume support remains intact, indicating that while buyers are currently hesitant to drive a aggressive rally, significant institutional distribution is also absent. Overall, these technicals point to a market in a low-momentum consolidation phase, with investors waiting for stronger fundamental catalysts before committing fresh capital.",
+    "change_pct": 0.25,
     "technicalIndicators": {
       "rsi": [
-        [
-          1781395200000,
-          null
-        ],
-        [
-          1781481600000,
-          60.39
-        ],
         [
           1781568000000,
           57.05
@@ -746,18 +738,18 @@
         ],
         [
           1796947200000,
+          41.32
+        ],
+        [
+          1797033600000,
+          null
+        ],
+        [
+          1797120000000,
           null
         ]
       ],
       "mfi": [
-        [
-          1781395200000,
-          null
-        ],
-        [
-          1781481600000,
-          52.15
-        ],
         [
           1781568000000,
           50.76
@@ -1472,18 +1464,18 @@
         ],
         [
           1796947200000,
+          40.54
+        ],
+        [
+          1797033600000,
+          null
+        ],
+        [
+          1797120000000,
           null
         ]
       ],
       "obv": [
-        [
-          1781395200000,
-          null
-        ],
-        [
-          1781481600000,
-          1245473644.0
-        ],
         [
           1781568000000,
           1184159107.0
@@ -2198,6 +2190,14 @@
         ],
         [
           1796947200000,
+          515850451.0
+        ],
+        [
+          1797033600000,
+          null
+        ],
+        [
+          1797120000000,
           null
         ]
       ]
@@ -2252,7 +2252,7 @@
       -8.56,
       5.58,
       -0.03,
-      -3.38,
+      -3.13,
       null,
       null
     ]
